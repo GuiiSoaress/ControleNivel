@@ -76,9 +76,9 @@
             LblIconPorcentagem = new Label();
             LblPercentualTanque = new Label();
             LblTextPercentualTanque = new Label();
-            panel1 = new Panel();
+            PnVolumeTanque = new Panel();
             LblLitros = new Label();
-            label4 = new Label();
+            LblVolumeLitros = new Label();
             label5 = new Label();
             PnTempoRestanteEsvaziamento = new Panel();
             LblMinEsvaziamento = new Label();
@@ -111,6 +111,25 @@
             PnFundoTempoOperacao = new Panel();
             ImgTempoOperacao = new PictureBox();
             LblTempoOperacao = new Label();
+            PnStatusBombas = new Panel();
+            PnFundoStatusBombas = new Panel();
+            LblTextStatusBombas = new Label();
+            LblTextBombaEntrada = new Label();
+            LblTextBombaSaida = new Label();
+            ImgBombaCinzaEntrada = new PictureBox();
+            ImgBombaCinzaSaida = new PictureBox();
+            PnBombaVerdeEntrada = new PictureBox();
+            PnBombaVermelhaEntrada = new PictureBox();
+            PnBombaVermelhaSaida = new PictureBox();
+            PnBombaVerdeSaida = new PictureBox();
+            Img01TanqueVazio = new PictureBox();
+            Img02Enchimento25 = new PictureBox();
+            Img03Enchimento50 = new PictureBox();
+            Img04Enchimento75 = new PictureBox();
+            Img05TanqueCheio100 = new PictureBox();
+            Img06Esvaziamento75 = new PictureBox();
+            Img07Esvaziamento50 = new PictureBox();
+            Img08Esvaziamento25 = new PictureBox();
             PnHeader.SuspendLayout();
             PnHoraSistema.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ImgIconData).BeginInit();
@@ -127,7 +146,7 @@
             PnFundoProcesso.SuspendLayout();
             PnIndicadores.SuspendLayout();
             PnPercentualTanque.SuspendLayout();
-            panel1.SuspendLayout();
+            PnVolumeTanque.SuspendLayout();
             PnTempoRestanteEsvaziamento.SuspendLayout();
             PnTempoRestanteEnchimento.SuspendLayout();
             PnVazaoSaida.SuspendLayout();
@@ -140,6 +159,22 @@
             PnTempoOperacao.SuspendLayout();
             PnFundoTempoOperacao.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ImgTempoOperacao).BeginInit();
+            PnStatusBombas.SuspendLayout();
+            PnFundoStatusBombas.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)ImgBombaCinzaEntrada).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)ImgBombaCinzaSaida).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)PnBombaVerdeEntrada).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)PnBombaVermelhaEntrada).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)PnBombaVermelhaSaida).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)PnBombaVerdeSaida).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Img01TanqueVazio).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Img02Enchimento25).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Img03Enchimento50).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Img04Enchimento75).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Img05TanqueCheio100).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Img06Esvaziamento75).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Img07Esvaziamento50).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Img08Esvaziamento25).BeginInit();
             SuspendLayout();
             // 
             // PnHeader
@@ -564,6 +599,14 @@
             // PnProcesso
             // 
             PnProcesso.BorderStyle = BorderStyle.FixedSingle;
+            PnProcesso.Controls.Add(Img08Esvaziamento25);
+            PnProcesso.Controls.Add(Img07Esvaziamento50);
+            PnProcesso.Controls.Add(Img06Esvaziamento75);
+            PnProcesso.Controls.Add(Img05TanqueCheio100);
+            PnProcesso.Controls.Add(Img04Enchimento75);
+            PnProcesso.Controls.Add(Img03Enchimento50);
+            PnProcesso.Controls.Add(Img02Enchimento25);
+            PnProcesso.Controls.Add(Img01TanqueVazio);
             PnProcesso.Controls.Add(PnFundoProcesso);
             PnProcesso.Location = new Point(309, 117);
             PnProcesso.Name = "PnProcesso";
@@ -607,8 +650,10 @@
             // PnIndicadores
             // 
             PnIndicadores.BorderStyle = BorderStyle.FixedSingle;
+            PnIndicadores.Controls.Add(PnFundoStatusBombas);
+            PnIndicadores.Controls.Add(PnStatusBombas);
             PnIndicadores.Controls.Add(PnPercentualTanque);
-            PnIndicadores.Controls.Add(panel1);
+            PnIndicadores.Controls.Add(PnVolumeTanque);
             PnIndicadores.Controls.Add(PnTempoRestanteEsvaziamento);
             PnIndicadores.Controls.Add(PnTempoRestanteEnchimento);
             PnIndicadores.Controls.Add(PnVazaoSaida);
@@ -663,16 +708,16 @@
             LblTextPercentualTanque.Text = "PERCENTUAL DO TANQUE";
             LblTextPercentualTanque.TextAlign = ContentAlignment.TopCenter;
             // 
-            // panel1
+            // PnVolumeTanque
             // 
-            panel1.BorderStyle = BorderStyle.FixedSingle;
-            panel1.Controls.Add(LblLitros);
-            panel1.Controls.Add(label4);
-            panel1.Controls.Add(label5);
-            panel1.Location = new Point(10, 271);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(210, 100);
-            panel1.TabIndex = 11;
+            PnVolumeTanque.BorderStyle = BorderStyle.FixedSingle;
+            PnVolumeTanque.Controls.Add(LblLitros);
+            PnVolumeTanque.Controls.Add(LblVolumeLitros);
+            PnVolumeTanque.Controls.Add(label5);
+            PnVolumeTanque.Location = new Point(10, 271);
+            PnVolumeTanque.Name = "PnVolumeTanque";
+            PnVolumeTanque.Size = new Size(210, 100);
+            PnVolumeTanque.TabIndex = 11;
             // 
             // LblLitros
             // 
@@ -685,16 +730,16 @@
             LblLitros.TabIndex = 9;
             LblLitros.Text = "Litros";
             // 
-            // label4
+            // LblVolumeLitros
             // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Segoe UI", 20F, FontStyle.Bold);
-            label4.ForeColor = SystemColors.Highlight;
-            label4.Location = new Point(60, 30);
-            label4.Name = "label4";
-            label4.Size = new Size(81, 37);
-            label4.TabIndex = 8;
-            label4.Text = "1000";
+            LblVolumeLitros.AutoSize = true;
+            LblVolumeLitros.Font = new Font("Segoe UI", 20F, FontStyle.Bold);
+            LblVolumeLitros.ForeColor = SystemColors.Highlight;
+            LblVolumeLitros.Location = new Point(60, 30);
+            LblVolumeLitros.Name = "LblVolumeLitros";
+            LblVolumeLitros.Size = new Size(81, 37);
+            LblVolumeLitros.TabIndex = 8;
+            LblVolumeLitros.Text = "1000";
             // 
             // label5
             // 
@@ -1041,6 +1086,212 @@
             LblTempoOperacao.TabIndex = 0;
             LblTempoOperacao.Text = "TEMPO DE OPERAÇÃO";
             // 
+            // PnStatusBombas
+            // 
+            PnStatusBombas.BorderStyle = BorderStyle.FixedSingle;
+            PnStatusBombas.Controls.Add(PnBombaVerdeSaida);
+            PnStatusBombas.Controls.Add(PnBombaVermelhaSaida);
+            PnStatusBombas.Controls.Add(PnBombaVermelhaEntrada);
+            PnStatusBombas.Controls.Add(PnBombaVerdeEntrada);
+            PnStatusBombas.Controls.Add(ImgBombaCinzaSaida);
+            PnStatusBombas.Controls.Add(ImgBombaCinzaEntrada);
+            PnStatusBombas.Controls.Add(LblTextBombaSaida);
+            PnStatusBombas.Controls.Add(LblTextBombaEntrada);
+            PnStatusBombas.Location = new Point(10, 383);
+            PnStatusBombas.Name = "PnStatusBombas";
+            PnStatusBombas.Size = new Size(446, 153);
+            PnStatusBombas.TabIndex = 13;
+            // 
+            // PnFundoStatusBombas
+            // 
+            PnFundoStatusBombas.BackColor = SystemColors.ControlDark;
+            PnFundoStatusBombas.BorderStyle = BorderStyle.FixedSingle;
+            PnFundoStatusBombas.Controls.Add(LblTextStatusBombas);
+            PnFundoStatusBombas.Location = new Point(10, 382);
+            PnFundoStatusBombas.Name = "PnFundoStatusBombas";
+            PnFundoStatusBombas.Size = new Size(446, 30);
+            PnFundoStatusBombas.TabIndex = 0;
+            // 
+            // LblTextStatusBombas
+            // 
+            LblTextStatusBombas.AutoSize = true;
+            LblTextStatusBombas.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            LblTextStatusBombas.ForeColor = Color.White;
+            LblTextStatusBombas.Location = new Point(139, 2);
+            LblTextStatusBombas.Name = "LblTextStatusBombas";
+            LblTextStatusBombas.Size = new Size(174, 21);
+            LblTextStatusBombas.TabIndex = 1;
+            LblTextStatusBombas.Text = "STATUS DAS BOMBAS";
+            // 
+            // LblTextBombaEntrada
+            // 
+            LblTextBombaEntrada.AutoSize = true;
+            LblTextBombaEntrada.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            LblTextBombaEntrada.Location = new Point(50, 30);
+            LblTextBombaEntrada.Name = "LblTextBombaEntrada";
+            LblTextBombaEntrada.Size = new Size(109, 15);
+            LblTextBombaEntrada.TabIndex = 7;
+            LblTextBombaEntrada.Text = "BOMBA ENTRADA";
+            // 
+            // LblTextBombaSaida
+            // 
+            LblTextBombaSaida.AutoSize = true;
+            LblTextBombaSaida.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            LblTextBombaSaida.Location = new Point(305, 31);
+            LblTextBombaSaida.Name = "LblTextBombaSaida";
+            LblTextBombaSaida.Size = new Size(90, 15);
+            LblTextBombaSaida.TabIndex = 8;
+            LblTextBombaSaida.Text = "BOMBA SAÍDA";
+            // 
+            // ImgBombaCinzaEntrada
+            // 
+            ImgBombaCinzaEntrada.Image = (Image)resources.GetObject("ImgBombaCinzaEntrada.Image");
+            ImgBombaCinzaEntrada.ImageLocation = "";
+            ImgBombaCinzaEntrada.InitialImage = null;
+            ImgBombaCinzaEntrada.Location = new Point(36, 50);
+            ImgBombaCinzaEntrada.Name = "ImgBombaCinzaEntrada";
+            ImgBombaCinzaEntrada.Size = new Size(141, 88);
+            ImgBombaCinzaEntrada.TabIndex = 9;
+            ImgBombaCinzaEntrada.TabStop = false;
+            // 
+            // ImgBombaCinzaSaida
+            // 
+            ImgBombaCinzaSaida.Image = (Image)resources.GetObject("ImgBombaCinzaSaida.Image");
+            ImgBombaCinzaSaida.ImageLocation = "";
+            ImgBombaCinzaSaida.InitialImage = null;
+            ImgBombaCinzaSaida.Location = new Point(282, 50);
+            ImgBombaCinzaSaida.Name = "ImgBombaCinzaSaida";
+            ImgBombaCinzaSaida.Size = new Size(141, 88);
+            ImgBombaCinzaSaida.TabIndex = 10;
+            ImgBombaCinzaSaida.TabStop = false;
+            // 
+            // PnBombaVerdeEntrada
+            // 
+            PnBombaVerdeEntrada.Image = (Image)resources.GetObject("PnBombaVerdeEntrada.Image");
+            PnBombaVerdeEntrada.ImageLocation = "";
+            PnBombaVerdeEntrada.InitialImage = null;
+            PnBombaVerdeEntrada.Location = new Point(36, 50);
+            PnBombaVerdeEntrada.Name = "PnBombaVerdeEntrada";
+            PnBombaVerdeEntrada.Size = new Size(141, 88);
+            PnBombaVerdeEntrada.TabIndex = 11;
+            PnBombaVerdeEntrada.TabStop = false;
+            PnBombaVerdeEntrada.Visible = false;
+            // 
+            // PnBombaVermelhaEntrada
+            // 
+            PnBombaVermelhaEntrada.Image = (Image)resources.GetObject("PnBombaVermelhaEntrada.Image");
+            PnBombaVermelhaEntrada.ImageLocation = "";
+            PnBombaVermelhaEntrada.InitialImage = null;
+            PnBombaVermelhaEntrada.Location = new Point(36, 50);
+            PnBombaVermelhaEntrada.Name = "PnBombaVermelhaEntrada";
+            PnBombaVermelhaEntrada.Size = new Size(141, 88);
+            PnBombaVermelhaEntrada.TabIndex = 12;
+            PnBombaVermelhaEntrada.TabStop = false;
+            PnBombaVermelhaEntrada.Visible = false;
+            // 
+            // PnBombaVermelhaSaida
+            // 
+            PnBombaVermelhaSaida.Image = (Image)resources.GetObject("PnBombaVermelhaSaida.Image");
+            PnBombaVermelhaSaida.ImageLocation = "";
+            PnBombaVermelhaSaida.InitialImage = null;
+            PnBombaVermelhaSaida.Location = new Point(282, 50);
+            PnBombaVermelhaSaida.Name = "PnBombaVermelhaSaida";
+            PnBombaVermelhaSaida.Size = new Size(141, 88);
+            PnBombaVermelhaSaida.TabIndex = 13;
+            PnBombaVermelhaSaida.TabStop = false;
+            PnBombaVermelhaSaida.Visible = false;
+            // 
+            // PnBombaVerdeSaida
+            // 
+            PnBombaVerdeSaida.Image = (Image)resources.GetObject("PnBombaVerdeSaida.Image");
+            PnBombaVerdeSaida.ImageLocation = "";
+            PnBombaVerdeSaida.InitialImage = null;
+            PnBombaVerdeSaida.Location = new Point(282, 50);
+            PnBombaVerdeSaida.Name = "PnBombaVerdeSaida";
+            PnBombaVerdeSaida.Size = new Size(141, 88);
+            PnBombaVerdeSaida.TabIndex = 14;
+            PnBombaVerdeSaida.TabStop = false;
+            PnBombaVerdeSaida.Visible = false;
+            // 
+            // Img01TanqueVazio
+            // 
+            Img01TanqueVazio.Image = (Image)resources.GetObject("Img01TanqueVazio.Image");
+            Img01TanqueVazio.Location = new Point(76, 36);
+            Img01TanqueVazio.Name = "Img01TanqueVazio";
+            Img01TanqueVazio.Size = new Size(444, 505);
+            Img01TanqueVazio.TabIndex = 1;
+            Img01TanqueVazio.TabStop = true;
+            // 
+            // Img02Enchimento25
+            // 
+            Img02Enchimento25.Image = (Image)resources.GetObject("Img02Enchimento25.Image");
+            Img02Enchimento25.Location = new Point(76, 36);
+            Img02Enchimento25.Name = "Img02Enchimento25";
+            Img02Enchimento25.Size = new Size(444, 505);
+            Img02Enchimento25.TabIndex = 2;
+            Img02Enchimento25.TabStop = false;
+            Img02Enchimento25.Visible = false;
+            // 
+            // Img03Enchimento50
+            // 
+            Img03Enchimento50.Image = (Image)resources.GetObject("Img03Enchimento50.Image");
+            Img03Enchimento50.Location = new Point(76, 36);
+            Img03Enchimento50.Name = "Img03Enchimento50";
+            Img03Enchimento50.Size = new Size(444, 505);
+            Img03Enchimento50.TabIndex = 3;
+            Img03Enchimento50.TabStop = false;
+            Img03Enchimento50.Visible = false;
+            // 
+            // Img04Enchimento75
+            // 
+            Img04Enchimento75.Image = (Image)resources.GetObject("Img04Enchimento75.Image");
+            Img04Enchimento75.Location = new Point(76, 36);
+            Img04Enchimento75.Name = "Img04Enchimento75";
+            Img04Enchimento75.Size = new Size(444, 505);
+            Img04Enchimento75.TabIndex = 4;
+            Img04Enchimento75.TabStop = false;
+            Img04Enchimento75.Visible = false;
+            // 
+            // Img05TanqueCheio100
+            // 
+            Img05TanqueCheio100.Image = (Image)resources.GetObject("Img05TanqueCheio100.Image");
+            Img05TanqueCheio100.Location = new Point(76, 36);
+            Img05TanqueCheio100.Name = "Img05TanqueCheio100";
+            Img05TanqueCheio100.Size = new Size(444, 505);
+            Img05TanqueCheio100.TabIndex = 5;
+            Img05TanqueCheio100.TabStop = false;
+            Img05TanqueCheio100.Visible = false;
+            // 
+            // Img06Esvaziamento75
+            // 
+            Img06Esvaziamento75.Image = (Image)resources.GetObject("Img06Esvaziamento75.Image");
+            Img06Esvaziamento75.Location = new Point(76, 36);
+            Img06Esvaziamento75.Name = "Img06Esvaziamento75";
+            Img06Esvaziamento75.Size = new Size(444, 505);
+            Img06Esvaziamento75.TabIndex = 6;
+            Img06Esvaziamento75.TabStop = false;
+            Img06Esvaziamento75.Visible = false;
+            // 
+            // Img07Esvaziamento50
+            // 
+            Img07Esvaziamento50.Image = (Image)resources.GetObject("Img07Esvaziamento50.Image");
+            Img07Esvaziamento50.Location = new Point(76, 36);
+            Img07Esvaziamento50.Name = "Img07Esvaziamento50";
+            Img07Esvaziamento50.Size = new Size(444, 505);
+            Img07Esvaziamento50.TabIndex = 7;
+            Img07Esvaziamento50.TabStop = false;
+            Img07Esvaziamento50.Visible = false;
+            // 
+            // Img08Esvaziamento25
+            // 
+            Img08Esvaziamento25.Image = (Image)resources.GetObject("Img08Esvaziamento25.Image");
+            Img08Esvaziamento25.Location = new Point(76, 36);
+            Img08Esvaziamento25.Name = "Img08Esvaziamento25";
+            Img08Esvaziamento25.Size = new Size(444, 505);
+            Img08Esvaziamento25.TabIndex = 8;
+            Img08Esvaziamento25.TabStop = false;
+            Img08Esvaziamento25.Visible = false;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -1082,8 +1333,8 @@
             PnIndicadores.ResumeLayout(false);
             PnPercentualTanque.ResumeLayout(false);
             PnPercentualTanque.PerformLayout();
-            panel1.ResumeLayout(false);
-            panel1.PerformLayout();
+            PnVolumeTanque.ResumeLayout(false);
+            PnVolumeTanque.PerformLayout();
             PnTempoRestanteEsvaziamento.ResumeLayout(false);
             PnTempoRestanteEsvaziamento.PerformLayout();
             PnTempoRestanteEnchimento.ResumeLayout(false);
@@ -1104,6 +1355,24 @@
             PnFundoTempoOperacao.ResumeLayout(false);
             PnFundoTempoOperacao.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)ImgTempoOperacao).EndInit();
+            PnStatusBombas.ResumeLayout(false);
+            PnStatusBombas.PerformLayout();
+            PnFundoStatusBombas.ResumeLayout(false);
+            PnFundoStatusBombas.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)ImgBombaCinzaEntrada).EndInit();
+            ((System.ComponentModel.ISupportInitialize)ImgBombaCinzaSaida).EndInit();
+            ((System.ComponentModel.ISupportInitialize)PnBombaVerdeEntrada).EndInit();
+            ((System.ComponentModel.ISupportInitialize)PnBombaVermelhaEntrada).EndInit();
+            ((System.ComponentModel.ISupportInitialize)PnBombaVermelhaSaida).EndInit();
+            ((System.ComponentModel.ISupportInitialize)PnBombaVerdeSaida).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Img01TanqueVazio).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Img02Enchimento25).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Img03Enchimento50).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Img04Enchimento75).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Img05TanqueCheio100).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Img06Esvaziamento75).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Img07Esvaziamento50).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Img08Esvaziamento25).EndInit();
             ResumeLayout(false);
         }
 
@@ -1179,9 +1448,9 @@
         private Label LblMinEnchimento;
         private Label LblTempoRestanteEnchimento;
         private Label LblTextTempoRestanteEnchimento;
-        private Panel panel1;
+        private Panel PnVolumeTanque;
         private Label LblLitros;
-        private Label label4;
+        private Label LblVolumeLitros;
         private Label label5;
         private Panel PnTempoRestanteEsvaziamento;
         private Label LblMinEsvaziamento;
@@ -1191,5 +1460,24 @@
         private Label LblIconPorcentagem;
         private Label LblPercentualTanque;
         private Label LblTextPercentualTanque;
+        private Panel PnFundoStatusBombas;
+        private Label LblTextStatusBombas;
+        private Panel PnStatusBombas;
+        private Label LblTextBombaEntrada;
+        private Label LblTextBombaSaida;
+        private PictureBox ImgBombaCinzaEntrada;
+        private PictureBox PnBombaVermelhaSaida;
+        private PictureBox PnBombaVermelhaEntrada;
+        private PictureBox PnBombaVerdeEntrada;
+        private PictureBox ImgBombaCinzaSaida;
+        private PictureBox Img01TanqueVazio;
+        private PictureBox PnBombaVerdeSaida;
+        private PictureBox Img04Enchimento75;
+        private PictureBox Img03Enchimento50;
+        private PictureBox Img02Enchimento25;
+        private PictureBox Img05TanqueCheio100;
+        private PictureBox Img06Esvaziamento75;
+        private PictureBox Img08Esvaziamento25;
+        private PictureBox Img07Esvaziamento50;
     }
 }
